@@ -28,7 +28,7 @@ invoke server --host 127.0.0.1 --port 8080 --no-reload
 Defaults are set for your Ollama notebook:
 
 ```bash
-export OLLAMA_BASE_URL=http://192.168.1.188:11434
+export OLLAMA_BASE_URL=http://localhost:11434
 export OLLAMA_MODEL=gemma4:e4b
 ```
 
